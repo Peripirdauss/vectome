@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# macOS / Editors
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local Real-ESRGAN binaries & model weights (download from xinntao/Real-ESRGAN)
+models/realesrgan/realesrgan-ncnn-vulkan
+models/realesrgan/models/*.bin
+models/realesrgan/models/*.param
+
+# Local evaluation dataset images & generated outputs (keep summary reports)
+Dataimg/
+result fix/*.svg
+result fix/*.png
